@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T01:06:30Z",
+  "title": "Ledgerline design system",
+  "extensions": {
+    "colorMeta": {
+      "accent-ink": {
+        "role": "primary",
+        "displayName": "Blue-green ink",
+        "tonalRamp": [
+          "oklch(15% 0.0846 174.9)",
+          "oklch(26% 0.0846 174.9)",
+          "oklch(38% 0.0846 174.9)",
+          "oklch(49% 0.0846 174.9)",
+          "oklch(61% 0.0846 174.9)",
+          "oklch(72% 0.0846 174.9)",
+          "oklch(84% 0.0846 174.9)",
+          "oklch(95% 0.0846 174.9)"
+        ]
+      },
+      "accent-ink-dark": {
+        "role": "primary",
+        "displayName": "Mint ink",
+        "tonalRamp": [
+          "oklch(15% 0.1204 172.7)",
+          "oklch(26% 0.1204 172.7)",
+          "oklch(38% 0.1204 172.7)",
+          "oklch(49% 0.1204 172.7)",
+          "oklch(61% 0.1204 172.7)",
+          "oklch(72% 0.1204 172.7)",
+          "oklch(84% 0.1204 172.7)",
+          "oklch(95% 0.1204 172.7)"
+        ]
+      },
+      "command-ink": {
+        "role": "primary",
+        "displayName": "Command green",
+        "tonalRamp": [
+          "oklch(15% 0.0827 174.4)",
+          "oklch(26% 0.0827 174.4)",
+          "oklch(38% 0.0827 174.4)",
+          "oklch(49% 0.0827 174.4)",
+          "oklch(61% 0.0827 174.4)",
+          "oklch(72% 0.0827 174.4)",
+          "oklch(84% 0.0827 174.4)",
+          "oklch(95% 0.0827 174.4)"
+        ]
+      },
+      "fault-ink": {
+        "role": "secondary",
+        "displayName": "Vermilion",
+        "tonalRamp": [
+          "oklch(15% 0.1714 27.4)",
+          "oklch(26% 0.1714 27.4)",
+          "oklch(38% 0.1714 27.4)",
+          "oklch(49% 0.1714 27.4)",
+          "oklch(61% 0.1714 27.4)",
+          "oklch(72% 0.1714 27.4)",
+          "oklch(84% 0.1714 27.4)",
+          "oklch(95% 0.1714 27.4)"
+        ]
+      },
+      "fault-ink-dark": {
+        "role": "secondary",
+        "displayName": "Light vermilion",
+        "tonalRamp": [
+          "oklch(15% 0.1435 24.9)",
+          "oklch(26% 0.1435 24.9)",
+          "oklch(38% 0.1435 24.9)",
+          "oklch(49% 0.1435 24.9)",
+          "oklch(61% 0.1435 24.9)",
+          "oklch(72% 0.1435 24.9)",
+          "oklch(84% 0.1435 24.9)",
+          "oklch(95% 0.1435 24.9)"
+        ]
+      },
+      "review": {
+        "role": "secondary",
+        "displayName": "Ochre",
+        "tonalRamp": [
+          "oklch(15% 0.1282 57.5)",
+          "oklch(26% 0.1282 57.5)",
+          "oklch(38% 0.1282 57.5)",
+          "oklch(49% 0.1282 57.5)",
+          "oklch(61% 0.1282 57.5)",
+          "oklch(72% 0.1282 57.5)",
+          "oklch(84% 0.1282 57.5)",
+          "oklch(95% 0.1282 57.5)"
+        ]
+      },
+      "review-dark": {
+        "role": "secondary",
+        "displayName": "System orange",
+        "tonalRamp": [
+          "oklch(15% 0.1670 57.1)",
+          "oklch(26% 0.1670 57.1)",
+          "oklch(38% 0.1670 57.1)",
+          "oklch(49% 0.1670 57.1)",
+          "oklch(61% 0.1670 57.1)",
+          "oklch(72% 0.1670 57.1)",
+          "oklch(84% 0.1670 57.1)",
+          "oklch(95% 0.1670 57.1)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "tonalRamp": [
+          "oklch(15% 0.0152 229.2)",
+          "oklch(26% 0.0152 229.2)",
+          "oklch(38% 0.0152 229.2)",
+          "oklch(49% 0.0152 229.2)",
+          "oklch(61% 0.0152 229.2)",
+          "oklch(72% 0.0152 229.2)",
+          "oklch(84% 0.0152 229.2)",
+          "oklch(95% 0.0152 229.2)"
+        ]
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Light slate",
+        "tonalRamp": [
+          "oklch(15% 0.0067 228.9)",
+          "oklch(26% 0.0067 228.9)",
+          "oklch(38% 0.0067 228.9)",
+          "oklch(49% 0.0067 228.9)",
+          "oklch(61% 0.0067 228.9)",
+          "oklch(72% 0.0067 228.9)",
+          "oklch(84% 0.0067 228.9)",
+          "oklch(95% 0.0067 228.9)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "canvas-dark": {
+        "role": "neutral",
+        "displayName": "Dark canvas",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "primary-text": {
+        "role": "neutral",
+        "displayName": "Primary text",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "primary-text-dark": {
+        "role": "neutral",
+        "displayName": "Dark appearance text",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "on-accent": {
+        "role": "neutral",
+        "displayName": "Primary button label",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "on-accent-dark": {
+        "role": "neutral",
+        "displayName": "Dark appearance button label",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Finding counts and answer headings."
+      },
+      "workbook": {
+        "displayName": "Workbook",
+        "purpose": "Name of the selected workbook."
+      },
+      "request": {
+        "displayName": "Request",
+        "purpose": "Typed or dictated requests and the empty field prompt."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Finding names and primary button labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Responses and explanatory paragraphs."
+      },
+      "detail": {
+        "displayName": "Detail",
+        "purpose": "Expanded findings, notes, banners and supporting figures."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Workbook source and scope."
+      },
+      "address": {
+        "displayName": "Address",
+        "purpose": "Sheet and cell references."
+      },
+      "formula": {
+        "displayName": "Formula",
+        "purpose": "Proposed formulas and edit lines."
+      },
+      "comparison": {
+        "displayName": "Comparison",
+        "purpose": "Values in the two neighbouring cells."
+      },
+      "selected-formula": {
+        "displayName": "Selected formula",
+        "purpose": "The centre formula in the comparison strip."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "finding-disclosure",
+        "value": "160ms ease-out",
+        "purpose": "Expand or collapse a finding with a quarter-turn chevron. Disable this animation when Reduce Motion is active."
+      }
+    ],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Review the example repairs before accepting any edits.",
+      "html": "<button type=\"button\" class=\"ds-primary\">Review 3 repairs</button>",
+      "css": ".ds-primary{font:600 13px system-ui;color:white;background:rgb(2% 40% 33%);border:0;border-radius:999px;padding:7px 14px;cursor:default} .ds-primary:hover{cursor:pointer} .ds-primary:enabled:active{opacity:.78} .ds-primary:disabled{opacity:.42;cursor:default} .ds-primary:focus-visible{outline:2px solid Highlight;outline-offset:2px} @media(prefers-color-scheme:dark){.ds-primary{background:rgb(38% 86% 73%);color:black}}"
+    },
+    {
+      "name": "Send request",
+      "kind": "button",
+      "refersTo": "button-send",
+      "description": "Send the current request. The arrow stays white in both appearances.",
+      "html": "<button class=\"ds-send\" type=\"button\" aria-label=\"Send request\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 17V3M3.5 9.5 10 3l6.5 6.5\"/></svg></button>",
+      "css": ".ds-send{width:28px;height:28px;display:inline-grid;place-items:center;background:rgb(3% 39% 32%);color:white;border:0;border-radius:50%;padding:0;flex:none} .ds-send:hover{cursor:pointer} .ds-send:focus-visible{outline:2px solid Highlight;outline-offset:2px} .ds-send:active{filter:brightness(.9)} .ds-send:disabled{opacity:.42;cursor:default}"
+    },
+    {
+      "name": "View picker",
+      "kind": "nav",
+      "refersTo": "section-picker",
+      "description": "Preview of the native segmented control in the workbook toolbar.",
+      "html": "<div class=\"ds-picker\" role=\"group\" aria-label=\"View\"><label><input type=\"radio\" name=\"ds-view\" checked><span>Audit</span></label><label><input type=\"radio\" name=\"ds-view\" ><span>Agent</span></label><label><input type=\"radio\" name=\"ds-view\" ><span>Inputs</span></label></div>",
+      "css": ".ds-picker{display:inline-flex;margin:12px 16px;font:13px system-ui;color:#272727;background:#ebebeb;border-radius:6px} .ds-picker label{position:relative;flex:1} .ds-picker input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer} .ds-picker span{display:block;min-width:62px;line-height:24px;text-align:center;border-radius:6px} .ds-picker input:checked+span{background:#cdcdcd} .ds-picker input:hover+span{background-color:#ddd} .ds-picker input:active+span{background-color:#ccc} .ds-picker input:focus-visible+span{outline:2px solid Highlight;outline-offset:2px} @media(prefers-color-scheme:dark){.ds-picker{background:#303030;color:#ddd}.ds-picker input:checked+span{background:#4a4a4a}.ds-picker input:hover+span{background-color:#414141}.ds-picker input:active+span{background-color:#555}}"
+    },
+    {
+      "name": "Cell link",
+      "kind": "button",
+      "refersTo": "cell-link",
+      "description": "Trace a reference in a file or reveal the live cell in Excel.",
+      "html": "<button type=\"button\" class=\"ds-cell\" title=\"Trace Forecast!F11\">Forecast!F11</button>",
+      "css": ".ds-cell{color:rgb(2% 40% 33%);font:500 11px ui-monospace,monospace;padding:0;border:0;background:transparent} .ds-cell:hover{cursor:pointer} .ds-cell:focus-visible{outline:2px solid Highlight;outline-offset:2px} .ds-cell:active{opacity:.78} @media(prefers-color-scheme:dark){.ds-cell{color:rgb(38% 86% 73%)}}"
+    },
+    {
+      "name": "Neighbouring periods",
+      "kind": "custom",
+      "refersTo": "comparison-strip",
+      "description": "The affected formula is centred between the formulas one column to either side.",
+      "html": "<div class=\"ds-neighbours\" role=\"group\" aria-label=\"Adjacent periods\"><button type=\"button\" title=\"Forecast!E11   =E8*E10\"><span>E11</span><span>=E8*E10</span></button><button type=\"button\" title=\"Forecast!F11   =#REF!*F10\"><span>F11</span><span>=#REF!*F10</span></button><button type=\"button\" title=\"Forecast!G11   =G8*G10\"><span>G11</span><span>=G8*G10</span></button></div>",
+      "css": ".ds-neighbours{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:.6px solid rgb(0 0 0 / .12);border-radius:7px;overflow:hidden} .ds-neighbours button{border:0;padding:9px 5px;display:grid;gap:5px;min-width:0;color:#272727;background:white;font:11px ui-monospace,monospace} .ds-neighbours span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .ds-neighbours button+button{border-inline-start:1px solid rgb(0 0 0 / .12)} .ds-neighbours button span:first-child{font-weight:500;color:rgb(32% 36% 38%)} .ds-neighbours button:nth-child(2){background:rgb(66% 13% 12% / .075);color:rgb(66% 13% 12%);font-weight:600} .ds-neighbours button:nth-child(2) span:first-child{color:inherit} .ds-neighbours button:hover{cursor:pointer} .ds-neighbours button:focus-visible{outline:2px solid Highlight;outline-offset:-2px} .ds-neighbours button:active{opacity:.78} @media(prefers-color-scheme:dark){.ds-neighbours,.ds-neighbours button+button{border-color:rgb(255 255 255 / .12)} .ds-neighbours button{color:#ddd;background:#1e1e1e} .ds-neighbours button span:first-child{color:rgb(77% 79% 80%)} .ds-neighbours button:nth-child(2){color:rgb(100% 54% 51%);background:rgb(100% 54% 51% / .075)}}"
+    },
+    {
+      "name": "Audit finding",
+      "kind": "custom",
+      "refersTo": "finding",
+      "description": "A disclosure expands within the list to show the local evidence and proposed formula.",
+      "html": "<details class=\"ds-finding\" open><summary><svg viewBox=\"0 0 16 16\" width=\"14\" height=\"14\" role=\"img\" aria-label=\"Error\"><path fill=\"currentColor\" d=\"M5 0h6l5 5v6l-5 5H5l-5-5V5Z\"/><path d=\"M8 4v5m0 2.5v.2\" stroke=\"white\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg><span>Broken reference<small>Operating income</small></span><code>Forecast!F11</code><svg width=\"11\" height=\"11\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 4l6 6-6 6\"/></svg></summary><p>The formula contains #REF!. Check the source row or column. Adjacent periods agree on =F8*F10.</p><div class=\"ds-neighbours\" role=\"group\" aria-label=\"Adjacent periods\"><button type=\"button\" title=\"Forecast!E11   =E8*E10\"><span>E11</span><span>=E8*E10</span></button><button type=\"button\" title=\"Forecast!F11   =#REF!*F10\"><span>F11</span><span>=#REF!*F10</span></button><button type=\"button\" title=\"Forecast!G11   =G8*G10\"><span>G11</span><span>=G8*G10</span></button></div><p>Proposed <code>=F8*F10</code></p></details>",
+      "css": ".ds-neighbours{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:.6px solid rgb(0 0 0 / .12);border-radius:7px;overflow:hidden} .ds-neighbours button{border:0;padding:9px 5px;display:grid;gap:5px;min-width:0;color:#272727;background:white;font:11px ui-monospace,monospace} .ds-neighbours span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .ds-neighbours button+button{border-inline-start:1px solid rgb(0 0 0 / .12)} .ds-neighbours button span:first-child{font-weight:500;color:rgb(32% 36% 38%)} .ds-neighbours button:nth-child(2){background:rgb(66% 13% 12% / .075);color:rgb(66% 13% 12%);font-weight:600} .ds-neighbours button:nth-child(2) span:first-child{color:inherit} .ds-neighbours button:hover{cursor:pointer} .ds-neighbours button:focus-visible{outline:2px solid Highlight;outline-offset:-2px} .ds-neighbours button:active{opacity:.78} @media(prefers-color-scheme:dark){.ds-neighbours,.ds-neighbours button+button{border-color:rgb(255 255 255 / .12)} .ds-neighbours button{color:#ddd;background:#1e1e1e} .ds-neighbours button span:first-child{color:rgb(77% 79% 80%)} .ds-neighbours button:nth-child(2){color:rgb(100% 54% 51%);background:rgb(100% 54% 51% / .075)}} .ds-finding{padding:13px 17px;color:#272727;font:12px system-ui}.ds-finding[open]{background:rgb(2% 40% 33% / .043)} .ds-finding summary{display:flex;gap:9px;align-items:center;list-style:none;font:600 13px system-ui}.ds-finding summary::-webkit-details-marker{display:none} .ds-finding summary:hover{cursor:pointer}.ds-finding summary:focus-visible{outline:2px solid Highlight;outline-offset:2px} .ds-finding summary>span{flex:1}.ds-finding small{display:block;margin-top:3px;font:11px system-ui} .ds-finding summary>svg:first-child{color:rgb(66% 13% 12%);flex:none}.ds-finding summary>svg:last-child{transition:transform .16s ease-out;flex:none} .ds-finding[open] summary>svg:last-child{transform:rotate(90deg)} .ds-finding p{margin:9px 0;line-height:1.4}.ds-finding p:last-child{margin-bottom:0} .ds-finding p,.ds-finding small,.ds-finding summary>svg:last-child{color:rgb(32% 36% 38%)} .ds-finding code{color:rgb(2% 40% 33%);font:500 11px ui-monospace,monospace}.ds-finding p code{font-size:12px;font-weight:400;margin-left:5px} @media(prefers-reduced-motion:reduce){.ds-finding summary>svg:last-child{transition:none}} @media(prefers-color-scheme:dark){.ds-finding{color:#ddd}.ds-finding[open]{background:rgb(38% 86% 73% / .043)}.ds-finding summary>svg:first-child{color:rgb(100% 54% 51%)}.ds-finding p,.ds-finding small,.ds-finding summary>svg:last-child{color:rgb(77% 79% 80%)}.ds-finding code{color:rgb(38% 86% 73%)}}"
+    },
+    {
+      "name": "Proposed edit",
+      "kind": "custom",
+      "refersTo": "edit-after",
+      "description": "A review lists the cell, reason, old value and proposed value in reading order.",
+      "html": "<div class=\"ds-edit\"><button type=\"button\" title=\"Trace Assumptions!D17\">Assumptions!D17</button><span>Add 50 bp</span><code>−  9.5%</code><code>+  10%</code></div>",
+      "css": ".ds-edit{display:grid;gap:5px;justify-items:start;color:#272727;font:500 12px system-ui}.ds-edit button{padding:0;border:0;background:none;color:rgb(2% 40% 33%);font:500 11px ui-monospace,monospace}.ds-edit button:hover{cursor:pointer}.ds-edit button:focus-visible{outline:2px solid Highlight;outline-offset:2px}.ds-edit button:active{opacity:.78} .ds-edit code{font:12px ui-monospace,monospace;color:rgb(32% 36% 38%);white-space:pre-wrap}.ds-edit code:last-child{color:rgb(2% 40% 33%)} @media(prefers-color-scheme:dark){.ds-edit{color:#ddd}.ds-edit code{color:rgb(77% 79% 80%)}.ds-edit button,.ds-edit code:last-child{color:rgb(38% 86% 73%)}}"
+    },
+    {
+      "name": "Request field",
+      "kind": "input",
+      "refersTo": "composer",
+      "description": "Single-line preview of the compact composer with dictation and send controls.",
+      "html": "<div class=\"ds-composer\"><input aria-label=\"Ask about a cell or change an input\" placeholder=\"Ask about a cell or change an input…\"><button type=\"button\" class=\"ds-mic\" aria-label=\"Dictate on this Mac\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7.5 4a2.5 2.5 0 0 1 5 0v6a2.5 2.5 0 0 1-5 0ZM4.5 9v1a5.5 5.5 0 0 0 11 0V9M10 15.5V18\"/></svg></button><button class=\"ds-send\" type=\"button\" aria-label=\"Send request\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 17V3M3.5 9.5 10 3l6.5 6.5\"/></svg></button></div>",
+      "css": ".ds-send{width:28px;height:28px;display:inline-grid;place-items:center;background:rgb(3% 39% 32%);color:white;border:0;border-radius:50%;padding:0;flex:none} .ds-send:hover{cursor:pointer} .ds-send:focus-visible{outline:2px solid Highlight;outline-offset:2px} .ds-send:active{filter:brightness(.9)} .ds-send:disabled{opacity:.42;cursor:default} .ds-composer{display:flex;align-items:center;gap:7px;background:white;padding:9px 8px 9px 12px;border-radius:12px;outline:1px solid rgb(0 0 0 / .12)} .ds-composer:has(input:focus-visible){outline:1.5px solid rgb(2% 40% 33%)}.ds-composer input{font:14px system-ui;min-width:0;flex:1;padding:0;border:0;background:none;color:#272727;outline:none} .ds-composer input::placeholder,.ds-mic{color:rgb(32% 36% 38%)}.ds-mic{display:grid;place-items:center;width:24px;height:25px;border:none;background:none;padding:0} .ds-mic:hover{cursor:pointer}.ds-mic:focus-visible{outline:2px solid Highlight;outline-offset:2px}.ds-mic:active{color:rgb(66% 13% 12%)} .ds-composer:has(input:placeholder-shown) .ds-send{opacity:.42;pointer-events:none} @media(prefers-color-scheme:dark){.ds-composer{background:#1e1e1e;outline-color:rgb(255 255 255 / .12)}.ds-composer input{color:#ddd}.ds-composer input::placeholder,.ds-mic{color:rgb(77% 79% 80%)}.ds-mic:active{color:rgb(100% 54% 51%)}.ds-composer:has(input:focus-visible){outline-color:rgb(38% 86% 73%)}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Mac audit workpaper",
+    "overview": "A reviewer should be able to look from Excel to Ledgerline and pick up the same cell immediately. The panel keeps the workbook in view, pairs each issue with its sheet address and lines up adjacent formulas so a broken reference stands out.\n\nThe panel uses the familiar density of a Mac inspector. Opening a finding makes room for evidence within the list. A proposed edit gets a separate review with the original value, the replacement and any estimated effects.",
+    "keyCharacteristics": [
+      "One resizable column with a persistent request field.",
+      "Equal-width periods with the affected cell in the middle.",
+      "Distinct treatments for formulas, numbers and plain-language explanations.",
+      "A visible destination for each edit."
+    ],
+    "rules": [
+      {
+        "name": "The Severity Rule",
+        "body": "Pair every finding color with a distinct symbol and an accessible severity label.",
+        "section": "colors"
+      },
+      {
+        "name": "The Figures Rule",
+        "body": "Use tabular digits for counts and monetary values. Keep full monospacing for cell references, formulas and the before-and-after edit lines.",
+        "section": "typography"
+      },
+      {
+        "name": "The Expansion Rule",
+        "body": "Expand a single finding in place and keep its neighbours in reading order. Rotate the disclosure chevron 90 degrees over 160 ms with ease-out, skipping animation under Reduce Motion.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the source and the destination of an edit explicit.",
+      "Do keep the original formula and neighbouring periods available during inspection.",
+      "Do check light and dark appearances at the minimum window width."
+    ],
+    "donts": [
+      "Don't use color alone to distinguish errors from review items.",
+      "Don't hide the request field inside scrolling results.",
+      "Don't give an unreviewed repair a direct apply action."
+    ]
+  }
+}

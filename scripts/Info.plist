@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>ca.advay.ledgerline</string>
+    <key>CFBundleName</key><string>Ledgerline</string>
+    <key>CFBundleDisplayName</key><string>Ledgerline</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleExecutable</key><string>Ledgerline</string>
+    <key>CFBundleIconFile</key><string>Ledgerline</string>
+    <key>CFBundleShortVersionString</key><string>0.1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSAppleEventsUsageDescription</key><string>Read a workbook you connect, jump to cells and apply only edits you review in Microsoft Excel.</string>
+    <key>NSMicrophoneUsageDescription</key><string>Listen to a modelling request when you turn on dictation. Audio stays on this Mac.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>Turn your spoken request into text using on-device English recognition.</string>
+    <key>CFBundleDocumentTypes</key>
+    <array><dict>
+        <key>CFBundleTypeName</key><string>Excel workbook</string>
+        <key>CFBundleTypeExtensions</key><array><string>xlsx</string><string>xlsm</string></array>
+        <key>CFBundleTypeRole</key><string>Viewer</string>
+        <key>LSHandlerRank</key><string>Alternate</string>
+    </dict></array>
+</dict>
+</plist>
