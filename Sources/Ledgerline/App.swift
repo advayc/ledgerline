@@ -53,6 +53,13 @@ private let hotKeyHandler: EventHandlerUPP = { _, event, _ in
             runCaptures(URL(fileURLWithPath: folder, isDirectory: true))
             return
         }
+        if let folder = argument("--demo-dir"), let model = argument("--demo-model") {
+            runPublicModelDemo(
+                source: URL(fileURLWithPath: model),
+                directory: URL(fileURLWithPath: folder, isDirectory: true),
+                live: CommandLine.arguments.contains("--demo-live"))
+            return
+        }
         if let folder = argument("--test-excel") {
             runExcelCheck(URL(fileURLWithPath: folder, isDirectory: true))
             return

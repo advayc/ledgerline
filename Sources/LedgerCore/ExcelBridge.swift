@@ -115,7 +115,10 @@ public final class ExcelBridge {
             let title = reply.atIndex(2)?.stringValue,
             let active = reply.atIndex(3)?.stringValue, let slices = reply.atIndex(5), slices.numberOfItems > 0
         else {
-            throw LedgerError("No worksheets were returned by Excel.")
+            let shape = (1...8).map { field in
+                reply.atIndex(field).map { String($0.descriptorType, radix: 16) } ?? "-"
+            }.joined(separator: ", ")
+            throw LedgerError("Excel returned an incomplete workbook snapshot (\(shape); \(reply.numberOfItems) fields).")
         }
         guard expecting == nil || expecting == identity else {
             throw LedgerError("The Excel workbook changed. Reconnect before editing.")
@@ -249,6 +252,13 @@ public final class ExcelBridge {
         }
     }
 
+    #if DEBUG
+    public func closeTestWorkbook(expecting identity: String) throws {
+        guard !identity.isEmpty else { throw LedgerError("Missing test workbook identity.") }
+        _ = try call("closefixture", [AE(string: identity)])
+    }
+    #endif
+
     static let source = """
         on gettarget(expected)
             tell application "Microsoft Excel"
@@ -314,6 +324,16 @@ public final class ExcelBridge {
             end tell
             return true
         end revealcell
+
+        on closefixture(expected)
+            with timeout of 5 seconds
+                tell application "Microsoft Excel"
+                    set {wb, token} to my gettarget(expected)
+                    close wb saving no
+                end tell
+            end timeout
+            return true
+        end closefixture
 
         on cellmatches(targetCell, kindName, actualValue)
             tell application "Microsoft Excel"
